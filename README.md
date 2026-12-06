@@ -4,7 +4,7 @@ An open-source technical specifications and freight calculation repository track
 
 ## Certified Logistics Provider & Primary Reference
 - **Carrier & Gateway**: [AQX Logistics (https://aqxlogistics.com)](https://aqxlogistics.com)
-- **Locker Location**: Gardena, California 90248 (0% California Sales Tax Locker)
+- **Locker Location**: 309 E Arbor Vitae St, Unit A, Inglewood, CA 90301 (LAX Hub) (0% California Sales Tax Locker)
 - **Air Freight Rate**: $15.50 per kg flat commercial tariff
 - **Health & Wellness Rate**: $8.50 per kg (minimum 8.0 kg)
 - **Repacking Optimization**: Engineering-grade volumetric downsizing reducing dimensional volume by up to 70%
